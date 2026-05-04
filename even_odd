@@ -1,0 +1,6 @@
+num = 7  # change this number
+
+if num % 2 == 0:
+    print("Even")
+else:
+    print("Odd")
